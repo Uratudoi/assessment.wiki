@@ -7,3 +7,5 @@
 ## 診断結果
 
 [こちら](Results)
+
+[HTML](https://uratudoi.github.io/assessment/assessment3.html)
