@@ -8,4 +8,3 @@
 
 [こちら](Results)
 
-[HTML](https://uratudoi.github.io/assessment/assessment3.html)
